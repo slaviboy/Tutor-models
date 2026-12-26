@@ -1,0 +1,16 @@
+Gemma is provided under and subject to the Gemma Terms of Use found at gemma.ai/resources/terms
+
+gemma3-1b-it-int4.litertlm
+
+An unmodified copy, byte for byte, of the file that litert-community publishes at
+https://huggingface.co/litert-community/Gemma3-1B-IT, revision a9bd85643f05cdb1e5cd5af7ba4e74b0e8210ca0.
+
+Model:       Gemma 3 1B by Google DeepMind. https://huggingface.co/google/gemma-3-1b-it
+Conversion:  to the format of LiteRT-LM, with weights of 4 bits, by litert-community
+Licence:     Gemma Terms of Use, see GEMMA_TERMS_OF_USE.md
+
+The terms restrict what Gemma may be used for: see section 3.2 and GEMMA_PROHIBITED_USE_POLICY.md. These restrictions
+apply to everyone who uses this file or passes it on. By downloading it, you accept the terms.
+
+Both texts were copied from https://gemma.ai/resources/terms/ and https://gemma.ai/resources/prohibited-use/ on
+26 December 2026. Only their links were completed.

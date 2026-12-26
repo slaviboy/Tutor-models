@@ -1,0 +1,22 @@
+Unmodified copies, byte for byte, of six files that the sherpa-onnx project made from the voice Supertonic 3. They were
+copied from https://huggingface.co/csukuangfj2/sherpa-onnx-supertonic-3-tts-int8-2026-05-11, revision
+cca5a0e6c96e1d2c720986bf7e75fcc81dee3ae4.
+
+Model:       Supertonic 3. Copyright (c) 2026 Supertone Inc. https://huggingface.co/Supertone/supertonic-3
+Conversion:  by the sherpa-onnx project. https://github.com/k2-fsa/sherpa-onnx
+Licence:     OpenRAIL-M, see LICENSE.txt
+
+The licence restricts what the voice may be used for: see paragraph 5 and Attachment A. These restrictions apply to
+everyone who uses these files or passes them on.
+
+Two files are identical to those of Supertone:
+
+    duration_predictor.int8.onnx    onnx/duration_predictor.onnx
+    text_encoder.int8.onnx          onnx/text_encoder.onnx
+
+Four files were changed by the sherpa-onnx project:
+
+    vector_estimator.int8.onnx      onnx/vector_estimator.onnx, with weights of 8 bits
+    vocoder.int8.onnx               onnx/vocoder.onnx, with weights of 8 bits
+    unicode_indexer.bin             onnx/unicode_indexer.json, in binary form
+    voice.bin                       the ten files in voice_styles/, in one binary file

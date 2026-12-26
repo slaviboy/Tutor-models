@@ -1,0 +1,5 @@
+# The model files are published as release files. They are too large for git.
+*.litertlm
+*.litertlm.part*
+*.onnx
+*.bin

@@ -1,0 +1,8 @@
+Qwen3-0.6B.litertlm
+
+An unmodified copy, byte for byte, of the file that litert-community publishes at
+https://huggingface.co/litert-community/Qwen3-0.6B, revision 8d42ab5f1db14cad987fac57aeb17d070f9e180d.
+
+Model:       Qwen3-0.6B by the Qwen team. Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen3-0.6B
+Conversion:  to the format of LiteRT-LM, by litert-community
+Licence:     Apache License 2.0, see LICENSE.txt
